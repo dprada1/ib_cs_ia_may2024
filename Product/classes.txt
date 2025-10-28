@@ -1,0 +1,99 @@
+# Class Name, Department
+UP History, UP
+Sociology, Social Studies
+Civics, Social Studies
+Law, Social Studies
+IB Economics 1, Economics
+IB Economics 2, Economics
+TOK 11, Core
+TOK 12, Core
+Advanced Spanish Literature, Spanish
+Spanish 2, Spanish
+Health, Health
+MS SLL, SLL
+HS SLL, SLL
+Leadership & Service, None
+MS ELL, ELL
+HS ELL, ELL
+Health 6, Health
+Health 9, Health
+CAS-NHS, Core
+Science 6, Science
+Science 7, Science
+Science 8, Science
+HS & Pre-IB Art, Art
+IB Visual Art HS Technology, Art
+HS Web Dev, IT
+MS Digital Lit, None
+MS DTM, IT
+MS Drama, Drama
+Secondary Math, Math
+MS Math 6, Math
+MS Math 7, Math
+IB Math AA HL 1, Math
+IB Math AA HL 2, Math
+IB Math AA SL 1, Math
+IB Math AA SL 2, Math
+Algebra 1, Math
+Algebra 2, Math
+IB History 1, History
+IB History 2, History
+SL & HL Chemistry, Science
+IB Coordinator, None
+Lab Science 8, Science
+Lab Science 10, Science
+IB Physics 1, Science
+IB Physics 2, Science
+IB Computer Science 1, IT
+IB Computer Science 2, IT
+IB Digital Society 1, Social Studies
+IB Digital Society 2, Social Studies
+Computer Science, IT
+MS PE, PE
+HS PE, PE
+MS & HS Music, Art
+MS & HS ELL, ELL
+English 6, English
+English 8, English
+MS Eng 6, English
+MS Eng 7, English
+MS Eng 8, English
+English Lit IB, English
+English 10, English
+English 9, English
+World History 8, History
+Social Studies 6, Socail Studies
+Social Studies 7, Socail Studies
+College Counselor, None
+Geometry 9, Math
+Algebra 2 Core, Math
+MS Math 7, Math
+Secondary Sub Teacher, None
+IB English A Lit & Lang 1, English
+IB English A Lit & Lang 2, English
+English 7, English
+IB English B Language 1, English
+IB English B Language 2, English
+IB Core 1, Core
+IB Core 2, Core
+MS Portuguese, Portuguese
+HS Portuguese, Portuguese
+IB Portuguese 1, Portuguese
+IB Portuguese 2, Portuguese
+Secondary & College Counselor, None
+PE 6, PE
+HL & SL Spanish, Spanish
+Spanish 2, Spanish
+Study Hall, Study Hall
+UP Spanish 6, UP
+UP Social Studies 6, UP
+IB Spanish Literature, Spanish
+Study Hall, Study Hall
+IB Biology 1, Science
+IB Biology 2, Science
+Biology 9, Science
+MS Art, Art
+HS Art, Art
+Learning Support Coordinator, None
+IB Math AI SL 1, Math
+IB Math AI SL 2, Math
